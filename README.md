@@ -6,4 +6,4 @@ Manejá autos clásicos en cinco países con tu copiloto cantando cada curva. Co
 
 ## Jugar
 
-Abrí [Yama's Rally](https://benjaadurazno-star.github.io/Yamas-Rally/).
+Abrí [Yama's Rally](https://yamas-rally.com).
